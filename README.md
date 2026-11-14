@@ -1,0 +1,79 @@
+# Belge Secure Notes
+
+**Keep what you saw, and why it mattered.**
+
+Start a note from a screen region. Select the part you need, let Notes create a new note with that image, and add the explanation that makes it useful later. Keep screenshots, written notes and tasks together in local notebooks.
+
+
+## See the current Windows interface
+
+Actual application captures: Office 0.4.47 and Encryptor 0.1.1. Document contents are synthetic examples. These are interface previews, separate from the explanatory diagrams below.
+
+![Belge Secure Notes Windows interface](docs/images/notes-windows.jpg)
+
+A reference-image note with a notebook, tags and written context. The sample image was prepared for this preview.
+
+## Turn a moment on screen into useful context.
+
+Capture a chart, an error message, a view of your work or another screen detail. Confirm the crop, then title the new note, write beside the image, add tags or pin it for quick access.
+
+The clip and its explanation stay together. Find clips in their own view, preview an image or prepare a note as a PDF when you want to share it.
+
+![Belge Secure promotional diagram or header](docs/images/notes-screen-note-en.png)
+
+## Organise the same information in the way you need.
+
+Use page or card views of the same note records. Keep notebooks and sections for projects, tags for connections and checklists for the next actions. Search titles, text and tasks when you need to return to a detail.
+
+Bring in text, Markdown or supported individual Keep JSON exports. Use compact writing tools and in-note find and replace as the material grows.
+
+![Belge Secure promotional diagram or header](docs/images/notes-en.png)
+
+## Keep the working collection and its copies distinct.
+
+Prepare a portable notebook backup including its clips, optionally encrypted. Export a shared note as PDF or Markdown, and use the Office protection workflow for the relevant supported outputs.
+
+Open an earlier retained note in a separate notebook while preserving the current note. Restore from trash when appropriate; Business can optionally restrict permanent cleanup and require protected output.
+
+## Keep research beside the work it informs.
+
+Move from a Notes tab to the report in Docs, the workbook in Sheets or the presentation in Slides. Your research does not have to become another disconnected window just to stay close to the project.
+
+Use the shared workspace when the tasks belong together, or run Notes separately for everyday capture.
+
+## Make the detail useful later.
+
+Choose Notes when a picture needs an explanation, a thought needs a place and the collection should stay under your control. Capture first, organise when ready, and choose the copy you share.
+
+## Part of the Belge Secure family
+
+Use Belge Secure Notes on its own or alongside the [Office workspace](https://github.com/OnayGencturk/belge-secure-office). The five document editors can work as tabs in one Office window.
+
+## Before you rely on it
+
+Windows preview. Check the release information for the package you use and review important imported documents and exported results.
+
+<details>
+<summary>Scope, protection and compatibility</summary>
+
+### Does a screen clip become a new note?
+
+Yes. Confirming a selected screen crop creates a new note with the image. You can then add its explanation and organise it. This is not a promise of drawing directly over the image or automatic OCR inside Notes.
+
+### What is included in previous versions and backups?
+
+The supported note-history workflow retains the note and its associated clip, and opens an older version as a separate notebook. Retention limits apply; history is not a portable backup. Use the notebook-backup workflow when you need a separate file.
+
+### Is encrypted work automatic from the first launch?
+
+Encryption is a deliberate choice or a managed policy. Enable the relevant encrypted-work/protected-output options and review the current package’s behaviour; ordinary existing files are not retroactively encrypted.
+
+</details>
+
+## Use and support
+
+Free for personal and internal business use under the project licence. Read LICENSE for redistribution and other conditions. Third-party components retain their own licence terms.
+
+If this is the kind of software you want to see grow, you can buy me a coffee. Support is voluntary and never a condition of using the software.
+
+[Buy me a coffee](https://buymeacoffee.com/onaygencturk)
