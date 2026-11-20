@@ -9,13 +9,20 @@ Start a note from a screen region. Select the part you need, let Notes create a 
 > **Development preview — not a finished product.** This software is still being designed and developed. It may contain defects or security vulnerabilities and may lose data or produce incorrect results. It is provided as is, without warranties or legal assurance to the extent permitted by law. Assess suitability, keep independent backups and verify important results. Read the [licence and development-stage terms](LICENSE) before accepting them or exercising the licensed permissions. Mandatory legal rights remain protected.
 
 
-## Windows interface previews
+## See the current Windows interface
 
-These application screenshots show earlier Office 0.4.47 and Encryptor 0.1.1 interfaces. They are historical previews, not captures of the latest package or installer. Document contents are synthetic examples. The explanatory diagrams below are separate from these application captures.
+Actual native Windows application captures from the runtime prepared for Office 0.4.56 and Encryptor 0.1.10. Document contents are synthetic examples. Light and dark views are shown; explanatory diagrams below are separate.
 
-![Belge Secure Notes Windows interface](docs/images/notes-windows.jpg)
+![Belge Secure Notes, light interface](docs/images/notes-windows.jpg)
 
-A reference-image note with a notebook, tags and written context. The sample image was prepared for this preview.
+A project reference and review checklist in a local notebook.
+
+<details>
+<summary>Notes: dark interface</summary>
+
+![Belge Secure Notes, dark interface](docs/images/notes-windows-dark.jpg)
+
+</details>
 
 ## Turn a moment on screen into useful context.
 
