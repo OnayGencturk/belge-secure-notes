@@ -8,6 +8,8 @@ Start a note from a screen region. Select the part you need, let Notes create a 
 
 ## Explore the workspace
 
+Part of the Belge Secure family. [Explore the shared Office workspace and its working views](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/WORKSPACE-VIEWS.md).
+
 ![Belge Secure Notes, light interface](docs/images/notes-windows.jpg)
 
 A project reference and review checklist in a local notebook.
