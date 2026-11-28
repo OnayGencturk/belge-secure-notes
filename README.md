@@ -53,6 +53,14 @@ Use the shared workspace when the tasks belong together, or run Notes separately
 
 Choose Notes when a picture needs an explanation, a thought needs a place and the collection should stay under your control. Capture first, organise when ready, and choose the copy you share.
 
+## Read the note, not its formatting marks.
+
+The writing area displays rich text, including bold text, rather than leaving formatting markers in the reading surface. Keep notebook, section and tags beside the note, then move between page and card views of the same collection.
+
+The working-method control connects the same Notes editor to personal local work, Business rules or an authorised Library notebook. Ordinary local autosave, protected notebook backups and Library-managed documents are distinct storage choices. The shared tabbed settings keep appearance, working methods and product information organised.
+
+[Working methods and Library](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/LIBRARY.md) · [Settings and appearance](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/SETTINGS.md).
+
 ## Part of the Belge Secure family
 
 Use Belge Secure Notes on its own or alongside the [Office workspace](https://github.com/OnayGencturk/belge-secure-office). The five document editors can work as tabs in one Office window.
@@ -77,6 +85,8 @@ The supported note-history workflow retains the note and its associated clip, an
 Encryption is a deliberate choice or a managed policy. Enable the relevant encrypted-work/protected-output options and review the current package’s behaviour; ordinary existing files are not retroactively encrypted.
 
 </details>
+
+[Working methods and settings](docs/WORKING-METHODS.md)
 
 ## Use and support
 
