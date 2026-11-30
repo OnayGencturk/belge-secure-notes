@@ -65,6 +65,12 @@ The working-method control connects the same Notes editor to personal local work
 
 [Working methods and Library](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/LIBRARY.md) · [Settings and appearance](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/SETTINGS.md).
 
+## Encrypt the live notebook store and its portable backup
+
+In the Office lock menu, enable continuous encrypted work under Personal encryption settings to protect the live Notes database, safety backup and stored screen clips. Ordinary local live storage is unencrypted when this mode is off. For a portable copy, save notes and linked clips as a password-protected `.bnotes.bsecure` backup. The live-store setting and the portable backup are managed separately. Review what a screen clip contains before sharing or exporting it.
+
+[How protection works across the Belge Secure family](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/SECURITY-AND-PRIVACY.md).
+
 ## Part of the Belge Secure family
 
 Use Belge Secure Notes on its own or alongside the [Office workspace](https://github.com/OnayGencturk/belge-secure-office). The five document editors can work as tabs in one Office window.
