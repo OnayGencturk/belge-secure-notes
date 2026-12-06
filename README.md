@@ -1,5 +1,7 @@
 # Belge Secure Notes
 
+**Use Notes in Belge Secure Office** · [Download Office Alpha 1 for Windows x64 (.zip)](https://github.com/OnayGencturk/belge-secure-office/releases/download/v0.4.63-alpha.1/BelgeSecure-Office-Alpha-1-Windows-x64.zip) · [Installation guide](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/INSTALLATION.md)
+
 **Keep what you saw, and why it mattered.**
 
 Start a note from a screen region. Select the part you need, let Notes create a new note with that image, and add the explanation that makes it useful later. Keep screenshots, written notes and tasks together in local notebooks.
